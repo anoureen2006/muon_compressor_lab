@@ -20,7 +20,9 @@ An experimental PyTorch notebook study exploring **Muon** (momentum orthogonaliz
 ## Key Takeaways
 
 - **Optimization vs. Runtime:** On a 400-step Tiny Shakespeare NanoGPT run, Hybrid Muon + AdamW achieved lower final validation loss (`1.5797`) than AdamW alone (`1.7044`), while taking longer wall-clock time (`460.62s` vs. `23.75s`) due to Newton–Schulz matrix iterations and diagnostic logging.
-- **Compression + Error Feedback:** Compressing 2D updates with error feedback helps preserve convergence while reducing transmitted update bytes; fill in your exact final joint-ablation numbers (`val_loss`, `cum_wire_kib`, and `elapsed_s`) from `joint_ablation_results.json` here if desired.
+- **Compression + Error Feedback:** Compressing 2D updates with error feedback helps preserve convergence while reducing transmitted update bytes.
+
+
 
 ## References
 
